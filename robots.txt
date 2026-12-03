@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kumar4779.github.io/sunlight-research/sitemap.xml
